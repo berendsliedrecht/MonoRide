@@ -17,6 +17,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.monoapps.monoride.ui.DataScreen
 import com.monoapps.monoride.ui.MapScreen
 import com.monoapps.monoride.ui.RidesScreen
+import com.monoapps.monoride.ui.systemTypography
 import com.mudita.mmd.ThemeMMD
 
 enum class Screen { Map, Rides, Data }
@@ -25,7 +26,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            ThemeMMD {
+            ThemeMMD(typography = systemTypography) {
                 RideApp()
             }
         }
